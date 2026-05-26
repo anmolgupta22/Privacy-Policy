@@ -1,6 +1,6 @@
 # Privacy Policy for Stranger Girl
 
-**Last updated: May 25, 2026**
+**Last updated: May 26, 2026**
 
 Welcome to **Stranger Girl**.
 
@@ -30,6 +30,20 @@ To deliver push notifications, our app uses **Firebase Cloud Messaging (FCM)** b
 
 You can disable notifications at any time from your device settings, which will stop this identifier from being used.
 
+### Advertising Identifier (Google AdMob)
+
+Our app uses **Google AdMob** to display advertisements. AdMob may automatically collect:
+
+- Android Advertising ID (GAID)
+- Device information (model, OS version)
+- IP address (used to infer general location for ad targeting)
+- App usage and interaction data
+
+This data is managed entirely by Google and is used to serve relevant advertisements. We do not access or store this data ourselves.
+
+You can opt out of personalised ads at any time:
+**Settings → Google → Ads → Opt out of Ads Personalisation**
+
 ---
 
 ## 💬 Chat Messages
@@ -55,27 +69,42 @@ You can disable notifications at any time from your device settings, which will 
 | Data | Purpose | Stored? | Shared With |
 |---|---|---|---|
 | Firebase Device ID | Push notifications (FCM) | No (managed by Firebase) | Google/Firebase |
+| Android Advertising ID | Serving relevant ads via AdMob | No (managed by Google) | Google/AdMob |
 | Chat messages | Real-time relay to chat partner | No (ephemeral) | No third party |
 
-We do **not** use your data for advertising, profiling, or analytics.
+---
+
+## 📱 Advertising
+
+We use **Google AdMob** to display advertisements within the app. AdMob uses the Android Advertising ID (GAID) to serve personalised ads based on your interests and app behaviour.
+
+- [Google AdMob Partner Policy](https://support.google.com/admob/answer/6128543)
+- [How Google uses data from apps](https://policies.google.com/technologies/ads)
+
+To opt out of personalised advertising:
+**Settings → Google → Ads → Opt out of Ads Personalisation**
 
 ---
 
 ## 🔗 Third-Party Services
 
-Our app uses the following third-party service:
+Our app uses the following third-party services:
 
 - **Firebase Cloud Messaging (Google)** — for push notifications only.
   - [Google Privacy Policy](https://policies.google.com/privacy)
   - [Firebase Data Processing Terms](https://firebase.google.com/terms/data-processing-terms)
 
-We do **not** use any advertising SDKs, analytics SDKs, or crash reporting tools that collect personal information.
+- **Google AdMob** — for serving in-app advertisements.
+  - [AdMob Privacy & Terms](https://support.google.com/admob/answer/6128543)
+  - [Google Privacy Policy](https://policies.google.com/privacy)
 
 ---
 
-## 👧 Children's Privacy
+## 🔞 Age Restriction
 
-Our app does **not target users under the age of 12**. If you believe a child has used the app and shared data, please contact us and we will take immediate action.
+Stranger Girl is strictly intended for users **aged 18 and above**. We do not knowingly allow users under the age of 18 to use this app.
+
+If you believe an underage user has accessed the app, please contact us immediately at **guptalittle222@gmail.com** and we will take appropriate action.
 
 ---
 
